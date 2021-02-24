@@ -33,3 +33,18 @@ Pages 6-14:
 - But also, does inflammation not increase body temperature? (Seems like [yes](https://courses.lumenlearning.com/microbiology/chapter/inflammation-and-fever/)?) If so, why is [average body temperature dropping](https://elemental.medium.com/the-average-human-body-temperature-is-no-longer-98-6-f-c88c19716852)? Could inflammation be decreasing over the measured period?
 - Also, his idea that social safety is beneficial seems wrong if viewed from social baseline theory. It's not that social safety is beneficial, it's that social threat is harmful. He kind of addresses this on the section on threat but he still seems to view social safety as a benefit, not as normal
   - It is important whether social safety is baseline or not, and over what timeframes
+- I think what he's overall not getting is that stress is almost certainly still the right response to social threat. Over basically any timescale except maybe the past few decades
+- I just don't think you can judge whether borderline personality disorder or narcissistic personality disorder is pathological in peacetime
+  - Same goes for paranoia/conspiracy theories
+- 278: His stuff about genetic expression of opioid receptors sounds to me like orchid/dandelion stuff. It can't be that one configuration is always and forever better. It must be a complicated trade-off
+- Same goes for this idea that a certain gene makes you die sooner from social rejection. It can't be that that gene is just designed to kill you faster if you're rejected. It must be that they get stressed, and over historical time would have been more liable to reactive violence, but in today's society that kind of thing itself changes your circumstances (puts you in prison) in a way that lowers lifespan. Freud would not go along with this so easily. The reason this matters is because people are going to start crispring this shit soon if they haven't already. And you don't know what you've got til it's gone
+- Poor sleep doesn't disrupt the natural reduction of cortisol and epinephrine... Poor sleep is a good sign that you should not reduce cortisol and epinephrine. But I guess his view is that this stuff is getting triggered by imaginary threats, not real ones
+- To which I say... Nice problem to have. Just wait, and the selection might swing the other way.
+- Hygiene hypothesis
+  - Looks like it was proposed in 1968, by BM Greenwood, who noticed first that rheumatoid arthritis was super rare in West Africa, then that malaria appeared to prevent lab mice from getting autoimmune diseases... then someone else noticed something about helminths and hayfever
+- Other possible reason for inflammation... to **fight**
+The paper is very slanted towards, the "correct" or "beneficial" situation is social safety, which means less inflammation. But he doesn't think about the fact that social safety may only happen during peacetime. Whereas a lot more intense selection pressure occurs during wartime
+  - it's just one-sided. He's like almost there. But he still thinks one (high inflammation or low inflammation) is better than the other. Why not both, in different circumstances?
+  - But the helminth/diet stuff is interesting. I guess he's pushing towards... social safety is good, inflammation is bad, and also reactions towards social threats cause more inflammation without helminths
+  - This situation is unnatural, both because of lack of pathogens, and lack of socialising, therefore there's a pathological inflammation response. It might also be unnatural because of the lack of violence
+- I'll continue tomorrow without getting hung up on the benefits of inflammation
