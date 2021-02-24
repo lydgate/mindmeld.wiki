@@ -35,3 +35,13 @@
 - [[2021-02-17]]:    - [ ] BK to read Slavich: Social Safety Theory
 - [[2021-02-23]]:    - [ ] BK: Drill down on why nature is non-anticipatory and this is important
 - [[2021-02-23]]:  - [ ] We need to know more about these first things that have specific immunity
+- [[2021-02-23]]:- [ ] I want to look at actual [crystallization](https://en.wikipedia.org/wiki/Crystallization)
+- [[2021-02-23]]:1. [ ] Slavich: dive in and discuss
+- [[2021-02-23]]:1. [ ] Sapolosky: watch from beginning to learn about good/evil and its biological roots
+- [[2021-02-23]]:1. [ ] Re-watch Weinstein video
+- [[2021-02-23]]:- [ ] Salon on interconnecting brains
+- [[2021-02-23]]:- [ ] BK: [The Last Question by Asimov](https://templatetraining.princeton.edu/sites/training/files/the_last_question_-_issac_asimov.pdf)
+- [[2021-02-23]]:- [ ] https://en.wikipedia.org/wiki/Geomagnetic_reversal
+- [[2021-02-23]]:- [ ] Tyler Faith: https://science.sciencemag.org/content/371/6531/811.abstract
+- [[2021-02-23]]:- [ ] Truth as a process of discovery; works as signposts or dialogues; "live" wikis simiar to Socrates' dialogues
+- [[2021-02-23]]:- [ ] May be interesting to do a salon on tools for collabortive thought; One example: - Author: [[David Chapman]]
