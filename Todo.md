@@ -6,6 +6,7 @@
 - [[Co-creation-of-the-self]]:- [ ] IG: Five points about _Grizzly Man_ from Whatsapp
 - [[Language]]:- [ ] BK: Process word/world thread
 - [[Language]]:- [ ] BK: Process word/world zettel [[12/506a1]]
+- [[Slavich-Questions]]:    - [ ] BK: Drill down on why nature is non-anticipatory and this is important
 - [[Social-Baseline-Theory]]:- [ ] To be elaborated, but the load sharing explanation of the evolutionary importance of social resources is interestingly tested in this study: https://www.researchgate.net/publication/222394512_Social_Support_and_the_Perception_of_Geographical_Slant:  ABSTRACT: The visual perception of geographical slant is influenced by physiological resources, such as physical fitness, age, and being physically refreshed. In two studies we tested whether a psychosocial resource, social support, can also affect the visual perception of slants. Participants accompanied by a friend estimated a hill to be less steep when compared to participants who were alone (Study 1). Similarly, participants who thought of a supportive friend during an imagery task saw a hill as less steep than participants who either thought of a neutral person or a disliked person (Study 2). In both studies, the effects of social relationships on visual perception appear to be mediated by relationship quality (i.e., relationship duration, interpersonal closeness, warmth). Artifacts such as mood, social desirability, and social facilitation did not account for these effects. **This research demonstrates that an interpersonal phenomenon, social support, can influence visual perception.**
 - [[2021-01-24]]:- [ ] Find this visionary/revisionary thing.
 - [[2021-01-24]]:- [ ] Chaos order chaos.
@@ -33,7 +34,6 @@
 - [[2021-02-17]]:    - [ ] BK: Gould. Spandrel? Side-effect or byproduct
 - [[2021-02-17]]:    - [ ] BK to read [Coan](https://scholar.google.com/citations?hl=en&user=8JyaSpgAAAAJ&view_op=list_works&sortby=pubdate): Social Baseline Theory
 - [[2021-02-17]]:    - [ ] BK to read Slavich: Social Safety Theory
-- [[2021-02-23]]:    - [ ] BK: Drill down on why nature is non-anticipatory and this is important
 - [[2021-02-23]]:  - [ ] We need to know more about these first things that have specific immunity
 - [[2021-02-23]]:- [ ] I want to look at actual [crystallization](https://en.wikipedia.org/wiki/Crystallization)
 - [[2021-02-23]]:1. [ ] Slavich: dive in and discuss
