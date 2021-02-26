@@ -4,6 +4,10 @@
 - [[Co-creation-of-the-self]]:- [ ] BK: Anil Seth, interoception
 - [[Co-creation-of-the-self]]:- [ ] BK: Noga Arikha on Tsakiris
 - [[Co-creation-of-the-self]]:- [ ] IG: Five points about _Grizzly Man_ from Whatsapp
+- [[Co-creation-of-the-self]]:- [ ] IG: Trevarthen and Tronick (primary & secondary intersubjectivity; still-face)
+- [[Co-creation-of-the-self]]:- [ ] IG: Katherine Nelson's script theory
+- [[Co-creation-of-the-self]]:- [ ] IG: Stern's psychoanalytic intersubjectivity model
+- [[Co-creation-of-the-self]]:- [ ] BK/IG: Read [this](https://psyche.co/ideas/our-greatest-invention-was-the-invention-of-invention-itself) together
 - [[Language]]:- [ ] BK: Process word/world thread
 - [[Language]]:- [ ] BK: Process word/world zettel [[12/506a1]]
 - [[Slavich-Questions]]:    - [ ] BK: Drill down on why nature is non-anticipatory and this is important
@@ -45,3 +49,7 @@
 - [[2021-02-23]]:- [ ] Tyler Faith: https://science.sciencemag.org/content/371/6531/811.abstract
 - [[2021-02-23]]:- [ ] Truth as a process of discovery; works as signposts or dialogues; "live" wikis simiar to Socrates' dialogues
 - [[2021-02-23]]:- [ ] May be interesting to do a salon on tools for collabortive thought; One example: - Author: [[David Chapman]]
+- [[2021-02-26]]:- [ ] BK: Look into epileptic/psychotic vision changes 
+- [[2021-02-26]]:- [ ] IG: Look for book about medication/madness and creative output, outsider art
+- [[2021-02-26]]:- [ ] Discuss Barbara Ehrenreich
+- [[2021-02-26]]:- [ ] Discuss Doris Lessing
