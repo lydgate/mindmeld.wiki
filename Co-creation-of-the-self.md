@@ -13,3 +13,6 @@ A child is first social and interactive, and selfhood comes as a side effect of 
 - [ ] BK: Anil Seth, interoception
 - [ ] BK: Noga Arikha on Tsakiris
 - [ ] IG: Five points about _Grizzly Man_ from Whatsapp
+- [ ] IG: Trevarthen and Tronick (primary & secondary intersubjectivity; still-face)
+- [ ] IG: Katherine Nelson's script theory
+- [ ] IG: Stern's psychoanalytic intersubjectivity model
