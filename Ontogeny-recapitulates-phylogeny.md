@@ -25,6 +25,7 @@ See [Recapitulation theory - Wikipedia](https://en.wikipedia.org/wiki/Recapitula
 
 - Iain McGilchrist, _The Master & His Emissary_
 - Carhart-Harris, "The Entropic Brain"
+- Gottlieb's epigenetic landscape
 
 ## Comments
 
