@@ -1,4 +1,3 @@
-- [[2021-02-28]]:        - [ ] I needs to find a way to systematically pull her info from old work in these domains. Evernote is easy, so do first, but most isn't, since so much used to be done on hard copies (the reading, the note-taking, the writing in some cases)
 - [[Co-creation-of-the-self]]:- [ ] BK: See [Phenomenological Approaches to Self-Consciousness (Stanford Encyclopedia of Philosophy): Intersubjective and social forms of self-consciousness](https://plato.stanford.edu/entries/self-consciousness-phenomenological/#SocForSelCon)
 - [[Co-creation-of-the-self]]:- [ ] BK: Master and Commander
 - [[Co-creation-of-the-self]]:- [ ] BK: Freud, Oceanic Feeling, Constructing Boundaries
@@ -54,3 +53,4 @@
 - [[2021-02-26]]:- [ ] IG: Look for book about medication/madness and creative output, outsider art
 - [[2021-02-26]]:- [ ] Discuss Barbara Ehrenreich
 - [[2021-02-26]]:- [ ] Discuss Doris Lessing
+- [[2021-02-28]]:        - [ ] I needs to find a way to systematically pull her info from old work in these domains. Evernote is easy, so do first, but most isn't, since so much used to be done on hard copies (the reading, the note-taking, the writing in some cases)
