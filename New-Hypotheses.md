@@ -1,2 +1,8 @@
-1. Child abuse is functionally adaptive
-2. Sexual percocity is what you should do if your environment is very unstable.
+1. Child abuse is functionally adaptive.
+to make society as a whole less violent, you need a system that abuses all kids
+   - this is the selection pressure required...
+
+
+
+Related, but not novel:
+1. Sexual percocity is what you should do if your environment is very unstable.
