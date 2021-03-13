@@ -27,3 +27,4 @@ A list of arguments against "truths" which seem to be self-evident but are proba
 1. Culture begins long before humans and may contain things as basic as imitation.
 1. Induction precedes deduction and deduction itself may not be possible without it.
 1. There is probably no sense in which the social sciences will stack cleanly onto biology, but more than that, there's no sense in which biology will cleanly stack onto chemistry or chemistry onto physics, or even subspecialties be compatible with each other. It's probably better to think of them as branches of language or thought than it is to think of them as fitting together in any "objective" sense.
+1. Corporal punishment, capital punishment, and human sacrifice were atrocities, but they were also instrumental in producing scalable societies in which individuals don't need to be punished or executed (because they monitor, discipline, and punish themselves pre-emptively).
