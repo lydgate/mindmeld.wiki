@@ -54,3 +54,7 @@
 - [[2021-02-26]]:- [ ] Discuss Barbara Ehrenreich
 - [[2021-02-26]]:- [ ] Discuss Doris Lessing
 - [[2021-02-28]]:        - [ ] I needs to find a way to systematically pull her info from old work in these domains. Evernote is easy, so do first, but most isn't, since so much used to be done on hard copies (the reading, the note-taking, the writing in some cases)
+- [[2021-03-17]]:- [ ] IG: Kids switch from safety-seeking in childhood to novelty-seeking in adolescence (and maybe back to safety-seeking in adulthood).
+- [[2021-03-17]]:- [ ] BK: Correct reality/modelling issues in 12/139e11a1
+- [[2021-03-17]]:- [ ] BK/IG: Read about abstraction/[word separates from world](https://twitter.com/bryankam/status/1327574676265164800)
+- [[2021-03-17]]:- [ ] IG: Articulate the general cusp catastrophe model, include the image, and elaborate example with predator/prey models, developmental cognitive transitinos, and real-time emotional states and flipppging between
