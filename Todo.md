@@ -58,3 +58,5 @@
 - [[2021-03-17]]:- [ ] BK: Correct reality/modelling issues in 12/139e11a1
 - [[2021-03-17]]:- [ ] BK/IG: Read about abstraction/[word separates from world](https://twitter.com/bryankam/status/1327574676265164800)
 - [[2021-03-17]]:- [ ] IG: Articulate the general cusp catastrophe model, include the image, and elaborate example with predator/prey models, developmental cognitive transitinos, and real-time emotional states and flipppging between
+- [[2021-03-24]]:- [ ] BK: Try to find PDF of A. C. Graham notes on Taoist Classics
+- [[2021-03-24]]:- [ ] BK to find Co-creation of the Self in McGilchrist 
