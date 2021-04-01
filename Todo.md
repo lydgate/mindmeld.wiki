@@ -60,3 +60,5 @@
 - [[2021-03-17]]:- [ ] IG: Articulate the general cusp catastrophe model, include the image, and elaborate example with predator/prey models, developmental cognitive transitinos, and real-time emotional states and flipppging between
 - [[2021-03-24]]:- [ ] BK: Try to find PDF of A. C. Graham notes on Taoist Classics
 - [[2021-03-24]]:- [ ] BK to find Co-creation of the Self in McGilchrist 
+- [[2021-03-31]]:- [ ] BK: Add Rovelli to [[Memory]] page: `rg memory ~/books/order-of-time.txt`
+- [[2021-03-31]]:- [ ] BK to search McGilchrist for universal knowledge base
