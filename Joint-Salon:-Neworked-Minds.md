@@ -11,8 +11,9 @@ and combine them with our hunches and turn them into something new.”
     - [Where Good Ideas Come From](https://www.youtube.com/watch?v=NugRZGDbPFU&t=5s) (5 min video)
     - [Two is the Magic Number: A New Science of Creativity](https://slate.com/human-interest/2010/09/two-is-the-magic-number-a-new-science-of-creativity.html)
     - [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/)
+    - [How Can We Develop Transformative Tools for Thought?](https://numinous.productions/ttft/)
     - Visa's thread? Or Eno or Kevin Kelly's original articles on scenius?
-    - 
+    
 - **Time zones:**
 - 9:00 PM in London
 - 10:00 PM in Berlin
