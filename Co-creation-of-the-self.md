@@ -18,4 +18,4 @@ A child is first social and interactive, and selfhood comes as a side effect of 
 - [ ] IG: Trevarthen and Tronick (primary & secondary intersubjectivity; still-face)
 - [ ] IG: Katherine Nelson's script theory
 - [ ] IG: Stern's psychoanalytic intersubjectivity model
-- [ ] BK/IG: Read [this](https://psyche.co/ideas/our-greatest-invention-was-the-invention-of-invention-itself) together
+- [x] BK/IG: Read [this](https://psyche.co/ideas/our-greatest-invention-was-the-invention-of-invention-itself) together

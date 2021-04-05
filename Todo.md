@@ -7,7 +7,6 @@
 - [[Co-creation-of-the-self]]:- [ ] IG: Trevarthen and Tronick (primary & secondary intersubjectivity; still-face)
 - [[Co-creation-of-the-self]]:- [ ] IG: Katherine Nelson's script theory
 - [[Co-creation-of-the-self]]:- [ ] IG: Stern's psychoanalytic intersubjectivity model
-- [[Co-creation-of-the-self]]:- [ ] BK/IG: Read [this](https://psyche.co/ideas/our-greatest-invention-was-the-invention-of-invention-itself) together
 - [[Language]]:- [ ] BK: Process word/world thread
 - [[Language]]:- [ ] BK: Process word/world zettel [[12/506a1]]
 - [[Slavich-Questions]]:    - [ ] BK: Drill down on why nature is non-anticipatory and this is important
