@@ -30,7 +30,8 @@ See [Recapitulation theory - Wikipedia](https://en.wikipedia.org/wiki/Recapitula
 
 ## Future Readings
 - On the evolutionary origins of cooperative behaviour. Links importantly with [[intersubjectivity]], [[co-creation of the self]], [[social baseline theory]], and [[Slavich Questions]]: https://henrich.fas.harvard.edu/files/henrich/file/henrich_and_muthukrishna_the_origins_and_psychology_of_human_cooperation_final.pdf
-    - Authors use cultural evolution, dual inheritance theory, and the extended evolutionary synthesis as their theoretical frameworks & evaluate connected theories and evidence, taking psychology in particular in mind: 
+    - Authors use cultural evolution, dual inheritance theory, and the extended evolutionary synthesis as their theoretical frameworks & evaluate connected theories and evidence, taking psychology in particular in mind
+    - Note: link is to final version of paper, but not the published because it's not open access. IG will get the pdf through university and upload if preferred. 
 
 ## Comments
 
