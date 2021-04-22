@@ -27,6 +27,11 @@ See [Recapitulation theory - Wikipedia](https://en.wikipedia.org/wiki/Recapitula
 - Carhart-Harris, "The Entropic Brain"
 - Gottlieb's epigenetic landscape
 
+
+## Future Readings
+- On the evolutionary origins of cooperative behaviour. Links importantly with [[intersubjectivity]], [[co-creation of the self]], [[social baseline theory]]: https://henrich.fas.harvard.edu/files/henrich/file/henrich_and_muthukrishna_the_origins_and_psychology_of_human_cooperation_final.pdf
+    - Authors use cultural evolution, dual inheritance theory, and the extended evolutionary synthesis as their theoretical frameworks & evaluate connected theories and evidence, taking psychology in particular in mind: 
+
 ## Comments
 
 - Is this a very wrong idea, that is worth drilling down ever-deeper because this very wrong path can lead to some very right/compelling truths? More specifically, this recapitulation idea is so seductive that it can be taken too far, much like a lot of Lamarckian hypotheses are so very wrong once you understand Darwin well. 
