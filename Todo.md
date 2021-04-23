@@ -61,12 +61,16 @@
 - [[2021-03-24]]:- [ ] BK to find Co-creation of the Self in McGilchrist 
 - [[2021-03-31]]:- [ ] BK: Add Rovelli to [[Memory]] page: `rg memory ~/books/order-of-time.txt`
 - [[2021-03-31]]:- [ ] BK to search McGilchrist for universal knowledge base
-- [[2021-04-23]]:  - [ ] BK: Dodd?
 - [[2021-04-23]]:  - [ ] BK: Mike?
 - [[2021-04-23]]:  - [ ] BK: Béa?
 - [[2021-04-23]]:  - [ ] BK: Roman?
-- [[2021-04-23]]:  - [ ] BK: JP?
 - [[2021-04-23]]:  - [ ] BK: Seth?
 - [[2021-04-23]]:  - [ ] BK: Check previous salon attendees
 - [[2021-04-23]]:  - [ ] BK: Check twitter likes
-- [[2021-04-23]]:  - [ ] BK: Check twitter DMs
+- [[2021-04-23]]:  - [ ] IG: Micheal Nielson ???? (Bryan, help me decide. I can imagine him being great but do we care about "politics"?)
+- [[2021-04-23]]:  - [ ] IG: Hanneke
+- [[2021-04-23]]:  - [ ] IG: Ken Koontz
+- [[2021-04-23]]:  - [ ] IG: Nastasia
+- [[2021-04-23]]:  - [ ] IG: Peter DeCourcey
+- [[2021-04-23]]:  - [ ] IG: Bruce Homer (CUNY, and his prof pal, Jan?)
+- [[2021-04-23]]:  - [ ] IG: Abele
