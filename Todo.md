@@ -61,7 +61,6 @@
 - [[2021-03-24]]:- [ ] BK to find Co-creation of the Self in McGilchrist 
 - [[2021-03-31]]:- [ ] BK: Add Rovelli to [[Memory]] page: `rg memory ~/books/order-of-time.txt`
 - [[2021-03-31]]:- [ ] BK to search McGilchrist for universal knowledge base
-- [[2021-04-23]]:  - [ ] BK: Mike?
 - [[2021-04-23]]:  - [ ] BK: Béa?
 - [[2021-04-23]]:  - [ ] BK: Roman?
 - [[2021-04-23]]:  - [ ] BK: Seth?
