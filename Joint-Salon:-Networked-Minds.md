@@ -1,5 +1,6 @@
 ## **Networked Minds: The History and Future of Collaboration**
 - List of active invitees: [[2021 04 23]]
+### **Salon Description**
 - **Interintellect hosts **[**Bryan Kam**](https://twitter.com/bryankam) and [**Isabela Granic**](https://twitter.com/PlayNiceInst)** join forces with a new salon that aims to take a deep dive into the history and potential of networked thought.  **
 - “The great driver of scientific and technological innovation [in the last
  600 years has been] the increase in our ability to reach out and 
