@@ -69,6 +69,3 @@
 - [[2021-04-23]]:  - [ ] BK: Seth?
 - [[2021-04-23]]:  - [ ] BK: Check previous salon attendees
 - [[2021-04-23]]:    - [ ] BK: Follow up with Kindra Crick
-- [[2021-04-23]]:  - [ ] IG: Ken Koontz
-- [[2021-04-23]]:  - [ ] IG: Nastasia
-- [[2021-04-23]]:  - [ ] IG: Peter DeCourcey
