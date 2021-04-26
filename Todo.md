@@ -3,7 +3,7 @@
 - [[Co-creation-of-the-self]]:- [ ] BK: Freud, Oceanic Feeling, Constructing Boundaries
 - [[Co-creation-of-the-self]]:- [ ] BK: Anil Seth, interoception
 - [[Co-creation-of-the-self]]:- [ ] BK: Noga Arikha on Tsakiris
-- [[Co-creation-of-the-self]]:- [ ] IG: Five points about _Grizzly Man_ from Whatsapp
+- [[Co-creation-of-the-self]]:- [x] IG: Five points about _Grizzly Man_ from Whatsapp (actually about identity and memory stages: [[2021 03 31]]
 - [[Co-creation-of-the-self]]:- [ ] IG: Trevarthen and Tronick (primary & secondary intersubjectivity; still-face)
 - [[Co-creation-of-the-self]]:- [ ] IG: Katherine Nelson's script theory
 - [[Co-creation-of-the-self]]:- [ ] IG: Stern's psychoanalytic intersubjectivity model
