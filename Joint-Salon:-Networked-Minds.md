@@ -3,6 +3,7 @@
 - Preparation notes for salon (mostly some thoughts on elements of effective intellectual communities, historically): 
     - [[2021 04 24]]
     - [[Social Zettelkasten]]
+    - Notes at bottom of [[ontogeny recapitulates phylogeny]]
 ### **Salon Description**
 - **Interintellect hosts **[**Bryan Kam**](https://twitter.com/bryankam) and [**Isabela Granic**](https://twitter.com/PlayNiceInst)** join forces with a new salon that aims to take a deep dive into the history and potential of networked thought.  **
 - “The great driver of scientific and technological innovation [in the last
