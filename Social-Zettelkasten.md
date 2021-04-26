@@ -18,7 +18,7 @@
 
 
 
-ALL WRITTEN ROUGH JOURNAL STYLE A WEEK AGO (ALL NEEDS DELETION OR EDITING)
+- ALL WRITTEN ROUGH JOURNAL STYLE A WEEK AGO (ALL NEEDS DELETION OR EDITING)
     - i wonder if there's something to be said for establishing a set of values for this type of project. One thing seems clear: My collaboration with [[Bryan]] is an interesting experiment of putting such a system to test. It's entirely new, works in clunky ways and often doesn't work, and it's clearly as much an emotional and social exercise as it is an intellectual one. But with all this acknowledged, I wonder if it isn't the perfect hotbed for further investigation, creation, and iteration of a real system, eventually, that others too can use. Clearly this is all connected to the themes I've been circling around [[Transformative Collaboration]] [[transdisciplinary]] [[alt-academic]] [[zettelkasten]]
     - Given the advantages of both the explore and exploit modes of thinking and doing, you'd want a [[social zettelkasten]] to allow for both. There's all sorts of interesting and fun design constraints you could experiment with to see what might be most effective. And there may be variability in those factors that make it effective for one group (or dyad) vs another. Some examples and considerations include:
         - Start every collective session in explore or exploit mode randomly, with the inability of participants to change. **Crtitically**: these modes should bear deeply in mind that what explore mode for a collective/dyad/collaboration can be very different than what's relevant for individuals. 
