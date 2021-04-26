@@ -1,4 +1,5 @@
-- Towards the study of, and contribution to, the development of a [[social zettelkasten]] system. 
+- Towards the study of, and contribution to, the development of a [[social zettelkasten]] system.
+    - relevant to [[Joint Salon: Networked Minds]] 
     - This social knowledge system is different from those that a few groups are trying to develop, at least those I know (Roam, Notion, Wikipedia?). There are a few differentiators: 
         - They start from the perspective of a knowledge system, second brain, designed for one individual; then they build out and ADD other minds to the same system. It's assumed that the mechanics and structure of an individual "second brain" work the same as those for a "collective consciousness"
         - This additive pile-on isn't going to work. We need to __start__ from the premise of a whole system that will have interacting parts. NOT from the perspective of that individual part, that just gets replicated a bunch of times and we hope for something to "emerge" that magically holds in place the individual parts
