@@ -16,16 +16,14 @@
 - [[2021-01-24]]:- [ ] Explore exploit explore.
 - [[2021-01-24]]:- [ ] Returning to youth.
 - [[2021-01-24]]:- [ ] IG: Kringelbach video
-- [[2021-02-01]]:  - [ ] IG: something about this
 - [[2021-02-01]]:  - [ ] BK: Ask Jake
 - [[2021-02-01]]:- [ ] [Geertz paper](https://hyp.is/vSfJKl8hEeuN07d4UKi_eg/www.ias.edu/clifford-geertz-work-and-legacy)
 - [[2021-02-01]]:- [ ] [Haptics of writing](https://hyp.is/QKnWMFvfEeudTtvOEEIk-g/www.intechopen.com/books/advances-in-haptics/digitizing-literacy-reflections-on-the-haptics-of-writing)
 - [[2021-02-02]]:- [ ] Sleeping alone
-- [[2021-02-03]]:- 00:10 [ ] IG: The hidden layer in PDP systems and back propagation... in old-school connectionist/AI system development 
 - [[2021-02-10]]:  - [ ] Continue with characteristics of revolutions
 - [[2021-02-10]]:  - [ ] Continue with timeline for humanity/civilization
 - [[2021-02-10]]:  - [ ] Critical periods
-- [[2021-02-10]]:  - [ ] Robert Sapolsky&#39;s lectures on biological 
+- [[2021-02-10]]:  - [ ] Robert Sapolsky&#39;s lectures on evolutionary biology
 - [[2021-02-10]]:  - [ ] Sapolsky: [https://youtu.be/X9CnuCvfhEc](https://www.google.com/url?q=https://youtu.be/X9CnuCvfhEc&amp;sa=D&amp;source=editors&amp;ust=1612990454297000&amp;usg=AOvVaw3uE0iGfHQ0CSRyI-es9odb)
 - [[2021-02-10]]:  - [ ] BK: Look into Lamarck
 - [[2021-02-15]]:- [ ] Consider moving developmental stages from [[2021-02-01]] to its own page
@@ -36,18 +34,18 @@
 - [[2021-02-17]]:- [ ] Look up DS book
 - [[2021-02-17]]:    - [ ] BK: Gould. Spandrel? Side-effect or byproduct
 - [[2021-02-17]]:    - [ ] BK to read [Coan](https://scholar.google.com/citations?hl=en&user=8JyaSpgAAAAJ&view_op=list_works&sortby=pubdate): Social Baseline Theory
-- [[2021-02-17]]:    - [ ] BK to read Slavich: Social Safety Theory
+- [[2021-02-17]]:    - [x] BK to read Slavich: Social Safety Theory
 - [[2021-02-23]]:  - [ ] We need to know more about these first things that have specific immunity
 - [[2021-02-23]]:- [ ] I want to look at actual [crystallization](https://en.wikipedia.org/wiki/Crystallization)
 - [[2021-02-23]]:1. [ ] Slavich: dive in and discuss
 - [[2021-02-23]]:1. [ ] Sapolosky: watch from beginning to learn about good/evil and its biological roots
 - [[2021-02-23]]:1. [ ] Re-watch Weinstein video
-- [[2021-02-23]]:- [ ] Salon on interconnecting brains
+- [[2021-02-23]]:- [x] Salon on interconnecting brains
 - [[2021-02-23]]:- [ ] BK: [The Last Question by Asimov](https://templatetraining.princeton.edu/sites/training/files/the_last_question_-_issac_asimov.pdf)
 - [[2021-02-23]]:- [ ] https://en.wikipedia.org/wiki/Geomagnetic_reversal
 - [[2021-02-23]]:- [ ] Tyler Faith: https://science.sciencemag.org/content/371/6531/811.abstract
 - [[2021-02-23]]:- [ ] Truth as a process of discovery; works as signposts or dialogues; "live" wikis simiar to Socrates' dialogues
-- [[2021-02-23]]:- [ ] May be interesting to do a salon on tools for collabortive thought; One example: - Author: [[David Chapman]]
+- [[2021-02-23]]:- [x] May be interesting to do a salon on tools for collabortive thought; One example: - Author: [[David Chapman]]
 - [[2021-02-26]]:- [ ] BK: Look into epileptic/psychotic vision changes 
 - [[2021-02-26]]:- [ ] IG: Look for book about medication/madness and creative output, outsider art
 - [[2021-02-26]]:- [ ] Discuss Barbara Ehrenreich
