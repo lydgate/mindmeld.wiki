@@ -35,7 +35,6 @@
 - [[2021-02-17]]:- [ ] Look up DS book
 - [[2021-02-17]]:    - [ ] BK: Gould. Spandrel? Side-effect or byproduct
 - [[2021-02-17]]:    - [ ] BK to read [Coan](https://scholar.google.com/citations?hl=en&user=8JyaSpgAAAAJ&view_op=list_works&sortby=pubdate): Social Baseline Theory
-- [[2021-02-17]]:    - [ ] BK to read Slavich: Social Safety Theory
 - [[2021-02-23]]:  - [ ] We need to know more about these first things that have specific immunity
 - [[2021-02-23]]:- [ ] I want to look at actual [crystallization](https://en.wikipedia.org/wiki/Crystallization)
 - [[2021-02-23]]:1. [ ] Slavich: dive in and discuss
