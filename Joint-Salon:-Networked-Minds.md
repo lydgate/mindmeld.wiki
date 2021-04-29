@@ -1,5 +1,7 @@
 ## **Networked Minds: The History and Future of Collaboration**
+
 - List of active invitees: [[2021 04 23]]
+- Feedback: [[Joint Salon: Networked Minds Feedback]]
 - Preparation notes for salon (mostly some thoughts on elements of effective intellectual communities, historically): 
     - [[2021 04 24]]
     - [[Social Zettelkasten]]
