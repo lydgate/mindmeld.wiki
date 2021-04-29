@@ -88,3 +88,9 @@ Beau:
 > I think it was just a large meeting, and was missing some of that organic, emergent spark of people just jumping in and chiming in—but the group that came together last night was def something moving.
 >
 > Each person brought in a perspective that really made me think, and I love that the most!
+
+Virginia:
+
+> Hi Bryan! It was great meeting you too. I really enjoyed yesterday's conversation and thought you and Isabela were great hosts! I've attended two other salons with varying numbers (5 and about 10) so it's been nice to see how different size affects the discussion. This one was particularly helpful in terms of thinking about what salon themes resonate across disciplines/experiences––everyone had something to say yesterday!
+>
+> I was wondering how you came up with the topic, and how many salons you've hosted previously? I'm looking forward to hosting one after attending a few more!
