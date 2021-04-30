@@ -94,3 +94,24 @@ Virginia:
 > Hi Bryan! It was great meeting you too. I really enjoyed yesterday's conversation and thought you and Isabela were great hosts! I've attended two other salons with varying numbers (5 and about 10) so it's been nice to see how different size affects the discussion. This one was particularly helpful in terms of thinking about what salon themes resonate across disciplines/experiences––everyone had something to say yesterday!
 >
 > I was wondering how you came up with the topic, and how many salons you've hosted previously? I'm looking forward to hosting one after attending a few more!
+
+Andrew:
+
+HI Isabela - thanks for inviting me to the salon. I was thinking to myself that maybe the best outcome of the whole thing was your running list of concepts, each of which could probably grow into its own salon. But I'm guessing you have a greater vision for all that. I'm eager to learn about it, along with hearing your thoughts about ii in general and how you relate to it. I simultaneously find it deliciously stimulating and totally overwhelming, but if you have figured out a path through it all, I would love to follow. Anyway, I hope we can chat when you get the chance.
+
+Sincerely,
+Andrew
+
+Harry:
+
+Hey Isabela! Congratulations on the salon last night - my god, that was an absolute resounding success!!
+
+Hanneke: 
+
+Loved it!:heart: Will get back to you about this for your notes:hugging_face:
+
+Victor:
+
+apropos last salon:  https://news.ycombinator.com/item?id=26935838
+the second suggestion made me jump cause i was thinking about it a lot during the salon -- tiddlywiki. i used it to manage my cross canada trip in veggie oil burning car (butter!). The salon itself was fucking awesome. Let's talk this weekend re. specifics.
+
