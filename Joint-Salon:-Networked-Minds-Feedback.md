@@ -115,6 +115,11 @@ Harry:
 
 Hey Isabela! Congratulations on the salon last night - my god, that was an absolute resounding success!!
 
+Amir:
+
+Isabela, it was so good! I also chatted with Bryan about it this morning, and although I find at that size the salon is more a podcast to me than a collaboration in itself (lol, cos for such a topic 3 hours is so short and I end up feeling either competitive to contribute or lay back and tune in), it was clearly such a hype drive for all the topics that came out of it. Already feeling fomo for any potential future ones i can't make haha!
+I wanna DO, is the main thing. My overarching feeling during the salon was 'damn i wanna DO stuff with so many people on so many things'
+
 Hanneke: 
 
 Loved it!:heart: Will get back to you about this for your notes:hugging_face:
