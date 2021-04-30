@@ -102,6 +102,15 @@ HI Isabela - thanks for inviting me to the salon. I was thinking to myself that 
 Sincerely,
 Andrew
 
+Rick:
+
+supreme salon. Brava! Messaged with Brian a little today, too. 
+threads for days... 
+
+What is self-evidently interesting: the dynamics of scenes past and present; tools for collective thought and work, past and present, and is the new stuff actually new in an important way?; what are the conditions/ingredients for designing collabs
+What I find extra fascinating is the probable post-pandemic surge in connection, reconnection, designing of spaces and times. An overcorrection from lockdown perhaps. But, this is the re-bundling I mentioned... and I think there'll be some glorious successes. New and lasting models, rebundled uni campuses, offices, theatre.
+
+
 Harry:
 
 Hey Isabela! Congratulations on the salon last night - my god, that was an absolute resounding success!!
