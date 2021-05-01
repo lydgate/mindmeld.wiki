@@ -67,3 +67,18 @@
 - [[2021-04-23]]:  - [ ] BK: Seth?
 - [[2021-04-23]]:  - [ ] BK: Check previous salon attendees
 - [[2021-04-23]]:    - [ ] BK: Follow up with Kindra Crick
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/FrontPage
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/RubberDucking
+- [[2021-04-30]]:- [ ] IG: “slow collaboration": look up whether there's history of thinking about this idea (e.g., letter-writing vs email vs text)
+- [[2021-04-30]]:- [ ] IG: look up "distributed cognition" literature and write summary of research findings (from cognitive science)
+- [[2021-04-30]]:- [ ] “colony consciousness”? (ants, bees…); related to distributed cognition above
+- [[2021-04-30]]:- [ ] BK: Jessica: "Sounds a lot like how ideas would form within one brain" intersubjectivity, succession of selves, competition within the brain
+- [[2021-04-30]]:- [ ] BK: Anthony Braxton has a theory that jazz improvisation is both between the individuals on stage AND the relationship between the audience and the stage
+- [[2021-04-30]]:- [ ] Slow versus fast (realtime?) collaborations
+- [[2021-04-30]]:- [ ] IG: Matt Clifford [on ambition](https://medium.com/entrepreneur-first/tech-entrepreneurship-and-the-disruption-of-ambition-4e6854121992)
+- [[2021-04-30]]:- [ ] Beau to Ernie on Tom Ford: https://youtu.be/ocBKgr4N9Dg
+- [[2021-04-30]]:- [ ] Shay https://twitter.com/NajlaAlariefy/status/1329144362131918848
+- [[2021-04-30]]:- [ ] Seitz https://www.howardbloom.net/global-brain/
+- [[2021-04-30]]:- [ ] Jessica: Insider language as API
+- [[2021-04-30]]:- [ ] Victor: Hacker News amazing responses to the question "how do you organize your knowledge?" https://news.ycombinator.com/item?id=26935838
+- [[2021-04-30]]:- [ ] https://www.packym.com/blog/conjuring-scenius
