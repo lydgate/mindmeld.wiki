@@ -7,6 +7,8 @@
     - [[2021 04 24]]
     - [[Social Zettelkasten]]
     - Notes at bottom of [[ontogeny recapitulates phylogeny]]
+- Follow up notes post salon:
+    - some connections with Kuhn (there are plenty more, for sure): [[2021 05 01]]
 ### **Salon Description**
 - **Interintellect hosts **[**Bryan Kam**](https://twitter.com/bryankam) and [**Isabela Granic**](https://twitter.com/PlayNiceInst)** join forces with a new salon that aims to take a deep dive into the history and potential of networked thought.  **
 - “The great driver of scientific and technological innovation [in the last
