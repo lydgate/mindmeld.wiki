@@ -1,3 +1,4 @@
+- [[2021-05-03]]:[ ] IG: in [[2021 05 03]] update all points with links, dev psych writing, links to specific studies (e.g., on script theory), and summaries of relevant zettels so entry is internally coherent within MM (get rid of red links)
 - [[Co-creation-of-the-self]]:- [ ] BK: See [Phenomenological Approaches to Self-Consciousness (Stanford Encyclopedia of Philosophy): Intersubjective and social forms of self-consciousness](https://plato.stanford.edu/entries/self-consciousness-phenomenological/#SocForSelCon)
 - [[Co-creation-of-the-self]]:- [ ] BK: Master and Commander
 - [[Co-creation-of-the-self]]:- [ ] BK: Freud, Oceanic Feeling, Constructing Boundaries
