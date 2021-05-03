@@ -1,0 +1,19 @@
+- ### All genuine progress is preceded by a partial weakening. "Degenerates" provide that weakening.
+    - From [[Nietzsche]]'s [[Human, All Too Human]]
+        - Some basic principles / processes that apply not only to humankind, but to all of nature (and beyond)
+            - "The danger to these strong communities founded on homogeneous individuals who have character is growing stupidity, which is gradually increased by heredity, and which, in any case, follows all stability like a shadow."
+            - "[[degenerates]]" in a community or society are essential
+            - they are individuals with the weakest ties (or fewest); they are more uncertain about the accepted dogma of a society and less likely to tow the line; they have a "weaker drive" to do so
+            - in this "wounded and weakened" position of the degenerate in a community, THIS is where the whole system gets "inoculated" with something new, a new idea (and perhaps new paradigms start here)
+            - like a vaccine, the organism (society) must be strong enough to take it in, and then the system grows stronger still through its learning to adjust to this insult
+            - "The strongest natures hold fast to the type; the weaker ones help to develop it further"
+                - LOVE this because it's counter intuitive in terms of considering strength and weakness and their functions
+                - weaker here means less absolute or wholly brainwashed by the beliefs of the community
+                - think most philosophers of science in the average university (stereotype)
+            - The linking of[[antifragile]] processes at both the individual and societal level is brilliant here. The same principles are working at both those system levels (above is societal, below individual):
+                - Individual: "rarely is degeneration, a crippling, even a vice or any physical or moral damage, unaccompanied by some gain in the other side."
+                - "the sicker man in a warlike and restless tribe, for example, may have more occasion to be by himself and may thus become calmer and wiser; the one-eyed will have one stronger eye; the blind will see more deeply within, and in any case have a keener sense of hearing."
+                - the task of [[education]]: "the educator must wound him, or utilize the wounds destiny inflicts upon him; and when pain and need have thus developed, something new and noble can then be inoculated in the wounded spots. His whole nature swill absorb this, and later, in its fruits, show the ennoblement."
+                    - related to Lukianoff and Haidt's Coddling of the American Mind [[Jonathan Haidt]]
+
+- Nietzsche's "degenerates" seem analogous to Tarnita's "out-of-sync loners"
