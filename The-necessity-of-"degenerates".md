@@ -1,5 +1,5 @@
 - ### All genuine progress is preceded by a partial weakening. "Degenerates" provide that weakening.
-    - From [[Nietzsche]]'s [[Human, All Too Human]]
+    - From [[Nietzsche]]'s [[Human, All Too Human]] (1878)
         - Some basic principles / processes that apply not only to humankind, but to all of nature (and beyond)
             - "The danger to these strong communities founded on homogeneous individuals who have character is growing stupidity, which is gradually increased by heredity, and which, in any case, follows all stability like a shadow."
             - "[[degenerates]]" in a community or society are essential
@@ -10,10 +10,23 @@
                 - LOVE this because it's counter intuitive in terms of considering strength and weakness and their functions
                 - weaker here means less absolute or wholly brainwashed by the beliefs of the community
                 - think most philosophers of science in the average university (stereotype)
-            - The linking of[[antifragile]] processes at both the individual and societal level is brilliant here. The same principles are working at both those system levels (above is societal, below individual):
+            - The linking of [[antifragile]] processes at both the individual and societal level is brilliant here. The same principles are working at both those system levels (above is societal, below individual):
                 - Individual: "rarely is degeneration, a crippling, even a vice or any physical or moral damage, unaccompanied by some gain in the other side."
+                    - But cf. Lermontov, who says the opposite, believing that amputations damage people's character
+                    - Cf. also arguments that intelligence/looks are just symptoms of underlying fitness. [E.g.](https://www.sciencedirect.com/science/article/abs/pii/S0160289610001315)
+                    - On the other hannd, there are examples like deafness improving vision, blindness improving hearing, etc. No idea the data on these or if they're folktales or what.
                 - "the sicker man in a warlike and restless tribe, for example, may have more occasion to be by himself and may thus become calmer and wiser; the one-eyed will have one stronger eye; the blind will see more deeply within, and in any case have a keener sense of hearing."
+                    - You could also argue that the sick become embittered.
                 - the task of [[education]]: "the educator must wound him, or utilize the wounds destiny inflicts upon him; and when pain and need have thus developed, something new and noble can then be inoculated in the wounded spots. His whole nature swill absorb this, and later, in its fruits, show the ennoblement."
                     - related to Lukianoff and Haidt's Coddling of the American Mind [[Jonathan Haidt]]
-
+                    - Kafka: [I think we ought to read only the kind of books that wound or stab us.](https://www.goodreads.com/quotes/237620-i-think-we-ought-to-read-only-the-kind-of)
+                    - Jesse's notion that learning has to be uncomfortable
+                    - Ericsson's notion that deliberate practice needs to be uncomfortable [overview](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1553-2712.2008.00227.x)
 - Nietzsche's "degenerates" seem analogous to Tarnita's "out-of-sync loners"
+- Joseph Schumpeter: [Creative Destruction](https://en.wikipedia.org/wiki/Creative_destruction), AKA Schumpeter's Gale
+    - One of the few early 20th century economists who did not see progress as gradual
+    - He got this from Marx, but also [Kondratiev waves](https://en.wikipedia.org/wiki/Kondratiev_wave)
+    - Did Nietzsche get it from Marx? It's sort of present in the Manifesto, but definitely present in the _Grundrisse_ (1857)
+    - May well have influenced Kuhn
+- Cuvier: [Catastrophism](https://en.wikipedia.org/wiki/Catastrophism) against Lyell's [Uniformitarianism](https://en.wikipedia.org/wiki/Uniformitarianism_(science))
+    - This continues, via Darwin (a geologist first and foremost, and a uniformitarian), today in Gould (punctuated equilibrium) vs Dawkins (gradualism)
