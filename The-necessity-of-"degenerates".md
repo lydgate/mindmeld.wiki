@@ -22,11 +22,12 @@
                     - Kafka: [I think we ought to read only the kind of books that wound or stab us.](https://www.goodreads.com/quotes/237620-i-think-we-ought-to-read-only-the-kind-of)
                     - Jesse's notion that learning has to be uncomfortable
                     - Ericsson's notion that deliberate practice needs to be uncomfortable [overview](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1553-2712.2008.00227.x)
+                    - Children below a certain age probably require less violence. See bit about authority figures in [[2021-05-03]]
 - Nietzsche's "degenerates" seem analogous to Tarnita's "out-of-sync loners"
-    - And Jaynes' view of Old Testament prophets. See [[Nabiim]]
-        - See [Zechariah 13:3-4](https://www.biblegateway.com/passage/?search=Zechariah+13:3-4&version=NRSV)
-        - Prophets are killed in times of stability, consulted in times of uncertainty
-        - Relates to stability vs plasticity. [[Pruning and Plasticity]]
+- And to Jaynes' view of Old Testament prophets. See [[Nabiim]]
+    - See [Zechariah 13:3-4](https://www.biblegateway.com/passage/?search=Zechariah+13:3-4&version=NRSV)
+    - Prophets are killed in times of stability, consulted in times of uncertainty
+    - Relates to stability vs plasticity. [[Pruning and Plasticity]]
 - Joseph Schumpeter: [Creative Destruction](https://en.wikipedia.org/wiki/Creative_destruction), AKA Schumpeter's Gale
     - From his major work, _Capitalism, Socialism, and Democracy_ (1942):
         - > The process of industrial mutation—if I may use that biological term—that incessantly revolutionizes the economic structure from within, incessantly destroying the old one, incessantly creating a new one. This process of Creative Destruction is the essential fact about capitalism. [1942, chap. VII; Schumpeter’s emphasis]
