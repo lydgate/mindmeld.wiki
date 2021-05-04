@@ -6,4 +6,9 @@
 > 
 > In their place is the considered subjective thought of moral teachers. Men still dreamed visions and heard dark speech perhaps. But Ecclesiastes and Ezra seek wisdom, not a god. They study the law. They do not roam out into the wilderness “inquiring of Yahweh.” By 400 B.C., bicameral prophecy is dead. “The nabiim shall be ashamed everyone of his visions.” If parents catch their children naba-ing or in dialogue with bicameral voices, they are to kill them on the spot ([Zechariah 13, 3–4](https://www.biblegateway.com/passage/?search=Zechariah+13:3-4&version=NRSV)).8 That is a severe injunction. If it was carried out, it is an evolutionary selection which helped move the gene pool of humanity toward subjectivity.
 
-See [[The necessity of "degenerates"]]
+In other words, it's possible that in stable times, prophets are killed, but in uncertain times, they are consulted.
+See [[The necessity of "degenerates"]].
+
+From [Human Sacrifice](https://via.hypothes.is/https://en.wikipedia.org/wiki/Human_sacrifice):
+
+> Human sacrifice may be a ritual practiced in a stable society, and may even be conducive to enhance societal bonds (see: Sociology of religion), both by creating a bond unifying the sacrificing community, and in combining human sacrifice and capital punishment, by removing individuals that have a negative effect on societal stability (criminals, religious heretics, foreign slaves or prisoners of war). However, outside of civil religion, human sacrifice may also result in outbursts of blood frenzy and mass killings that destabilize society. The bursts of society-sanctioned killings during European witch-hunts,[8] or during the French Revolutionary Reign of Terror, may show similar sociological patterns (see also Moral panic).
