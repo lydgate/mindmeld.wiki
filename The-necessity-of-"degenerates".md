@@ -14,7 +14,7 @@
                 - Individual: "rarely is degeneration, a crippling, even a vice or any physical or moral damage, unaccompanied by some gain in the other side."
                     - But cf. Lermontov, who says the opposite, believing that amputations damage people's character
                     - Cf. also arguments that intelligence/looks are just symptoms of underlying fitness. [E.g.](https://www.sciencedirect.com/science/article/abs/pii/S0160289610001315)
-                    - On the other hannd, there are examples like deafness improving vision, blindness improving hearing, etc. No idea the data on these or if they're folktales or what.
+                    - On the other hand, there are examples like deafness improving vision, blindness improving hearing, etc. No idea the data on these or if they're folktales or what.
                 - "the sicker man in a warlike and restless tribe, for example, may have more occasion to be by himself and may thus become calmer and wiser; the one-eyed will have one stronger eye; the blind will see more deeply within, and in any case have a keener sense of hearing."
                     - You could also argue that the sick become embittered.
                 - the task of [[education]]: "the educator must wound him, or utilize the wounds destiny inflicts upon him; and when pain and need have thus developed, something new and noble can then be inoculated in the wounded spots. His whole nature swill absorb this, and later, in its fruits, show the ennoblement."
@@ -24,8 +24,10 @@
                     - Ericsson's notion that deliberate practice needs to be uncomfortable [overview](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1553-2712.2008.00227.x)
 - Nietzsche's "degenerates" seem analogous to Tarnita's "out-of-sync loners"
 - Joseph Schumpeter: [Creative Destruction](https://en.wikipedia.org/wiki/Creative_destruction), AKA Schumpeter's Gale
+    - From his major work, _Capitalism, Socialism, and Democracy_ (1942):
+        - > The process of industrial mutation—if I may use that biological term—that incessantly revolutionizes the economic structure from within, incessantly destroying the old one, incessantly creating a new one. This process of Creative Destruction is the essential fact about capitalism. [1942, chap. VII; Schumpeter’s emphasis]
+        - From the phrasing, he definitely got this from Marx, but he also liked [Kondratiev waves](https://en.wikipedia.org/wiki/Kondratiev_wave)
     - One of the few early 20th century economists who did not see progress as gradual
-    - He got this from Marx, but also [Kondratiev waves](https://en.wikipedia.org/wiki/Kondratiev_wave)
     - Did Nietzsche get it from Marx? It's sort of present in the Manifesto, but definitely present in the _Grundrisse_ (1857)
     - May well have influenced Kuhn
 - Cuvier: [Catastrophism](https://en.wikipedia.org/wiki/Catastrophism) against Lyell's [Uniformitarianism](https://en.wikipedia.org/wiki/Uniformitarianism_(science))
