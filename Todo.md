@@ -1,5 +1,11 @@
 - [[2021-05-03]]:                - [ ] IG: Note: clarify these examples, given they happen at different time scales and so possibly conflate concepts
 - [[2021-05-03]]:[ ] IG: in [[2021 05 03]] update all points with links, dev psych writing, and summaries of relevant zettels so entry is internally coherent within MM (get rid of red links)
+- [[Agenda]]:- [ ] Read Graeber's [_Utopia of Rules_](https://amzn.to/3o0So0Q)
+- [[Agenda]]:- [ ] Read chat log from last salon
+- [[Agenda]]:- [ ] Read Sarah Perry, [Ignorance, a skilled practice – Carcinisation](https://carcinisation.com/2020/01/27/ignorance-a-skilled-practice/) (Jake's recommendation)
+- [[Agenda]]:- [ ] Read Shklovsky's _Art as Technique_
+- [[Agenda]]:- [ ] 2021-05-26 Salon (BK: prefer 2021-06-02)
+- [[Agenda]]:- [ ] 2021-05-27 Start Heyes' [_Cognitive Gadgets_]
 - [[Co-creation-of-the-self]]:- [ ] BK: See [Phenomenological Approaches to Self-Consciousness (Stanford Encyclopedia of Philosophy): Intersubjective and social forms of self-consciousness](https://plato.stanford.edu/entries/self-consciousness-phenomenological/#SocForSelCon)
 - [[Co-creation-of-the-self]]:- [ ] BK: Master and Commander
 - [[Co-creation-of-the-self]]:- [ ] BK: Freud, Oceanic Feeling, Constructing Boundaries
