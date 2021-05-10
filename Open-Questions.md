@@ -3,7 +3,7 @@
    - Why do we burn trees? 
    - Since the great oxidation event, things can burn! Why is combustion important to... everything?
    - What are the hemispheric differences in chimpanzees?
-
+   - Were there food shortages before the French Revolution?
 - Why is it so hard to focus on what is in front of us, here and now, compared with ruminating about the past or worrying about the future (this is a WHY question, not a should)?
 - What makes particular collaborations feel like play, even when there is stress, difficulty, and struggle?
 - Why does music make us feel so good?
