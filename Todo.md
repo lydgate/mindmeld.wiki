@@ -1,9 +1,9 @@
 - [[2021-05-03]]:                - [ ] IG: Note: clarify these examples, given they happen at different time scales and so possibly conflate concepts
 - [[2021-05-03]]:[ ] IG: in [[2021 05 03]] update all points with links, dev psych writing, and summaries of relevant zettels so entry is internally coherent within MM (get rid of red links)
 - [[Agenda]]:- [ ] Read Graeber's [_Utopia of Rules_](https://amzn.to/3o0So0Q)
-- [[Agenda]]:- [ ] Read chat log from last salon
 - [[Agenda]]:- [ ] Read Sarah Perry, [Ignorance, a skilled practice – Carcinisation](https://carcinisation.com/2020/01/27/ignorance-a-skilled-practice/) (Jake's recommendation)
 - [[Agenda]]:- [ ] Read Shklovsky's _Art as Technique_
+- [[Agenda]]:- [ ] Read Tucker's chapter (note: this might be way too neural-dense; Check for more "user friendly" version): Embodied Meaning:An Evolutionary-Developmental Analysis of Adaptive Semantics https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.878.9532&rep=rep1&type=pdf
 - [[Agenda]]:- [ ] 2021-05-26 Salon (BK: prefer 2021-06-02)
 - [[Agenda]]:- [ ] 2021-05-27 Start Heyes' [_Cognitive Gadgets_]
 - [[Co-creation-of-the-self]]:- [ ] BK: See [Phenomenological Approaches to Self-Consciousness (Stanford Encyclopedia of Philosophy): Intersubjective and social forms of self-consciousness](https://plato.stanford.edu/entries/self-consciousness-phenomenological/#SocForSelCon)
@@ -77,6 +77,32 @@
 - [[2021-04-23]]:    - [ ] BK: Follow up with Kindra Crick
 - [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/FrontPage
 - [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/RubberDucking
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/AssociatIve
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/2010-10-16-RavikantRifkinTwitterUndervaluesVsFacebook
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/LiterateProgramming
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/ToolsForThought
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/HypothesIs
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/EveryoneNeedsTheirOwnThinkingSpace
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/AnKi
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/MetaVerse
+- [[2021-04-30]]:  - [ ] https://nickhop.wordpress.com/2021/01/28/theory-as-a-lens-tool-or-musical-instrument/
+- [[2021-04-30]]:  - [ ] https://www.thefutureoftext.org/symposium.html
+- [[2021-04-30]]:    - [ ] https://www.thefutureoftext.org/symposium.html
+- [[2021-04-30]]:    - [ ] https://future-of-text.circle.so/c/welcom
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/BretVictor
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/DouglasEngelbart
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/CollectiveIntelligence
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/WhereGoodIdeasComeFrom
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/StreamFlowVsGardenStock
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/SwarmIng
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/MetaCognition
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/StigmergIc
+- [[2021-04-30]]:  - [ ] Johnson Emergence http://webseitz.fluxent.com/wiki/EmergEnce
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/EcosystemOfNetworks
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/JcrLicklider
+- [[2021-04-30]]:  - [ ] https://breakingsmart.substack.com/p/the-meaning-crisis-conspiracy
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/GrandChallenge
+- [[2021-04-30]]:  - [ ] http://webseitz.fluxent.com/wiki/EverythingIsAGraph
 - [[2021-04-30]]:- [ ] IG: “slow collaboration": look up whether there's history of thinking about this idea (e.g., letter-writing vs email vs text)
 - [[2021-04-30]]:- [ ] IG: look up "distributed cognition" literature and write summary of research findings (from cognitive science)
 - [[2021-04-30]]:- [ ] “colony consciousness”? (ants, bees…); related to distributed cognition above
@@ -87,6 +113,23 @@
 - [[2021-04-30]]:- [ ] Beau to Ernie on Tom Ford: https://youtu.be/ocBKgr4N9Dg
 - [[2021-04-30]]:- [ ] Shay https://twitter.com/NajlaAlariefy/status/1329144362131918848
 - [[2021-04-30]]:- [ ] Seitz https://www.howardbloom.net/global-brain/
+- [[2021-04-30]]:- [ ] https://en.wikipedia.org/wiki/Linguistic_relativity
+- [[2021-04-30]]:- [ ] http://webseitz.fluxent.com/wiki/NPC
+- [[2021-04-30]]:- [ ] https://onezero.medium.com/how-to-destroy-surveillance-capitalism-8135e6744d59
+- [[2021-04-30]]:- [ ] https://medium.com/a-history-of-the-future-in-100-objects/3-the-guide-e4c1b34650e1
+- [[2021-04-30]]:- [ ] http://webseitz.fluxent.com/wiki/2018-03-07-ForteProgressiveSummarizationVTheFasterYouForgetTheFasterYouLearn
 - [[2021-04-30]]:- [ ] Jessica: Insider language as API
 - [[2021-04-30]]:- [ ] Victor: Hacker News amazing responses to the question "how do you organize your knowledge?" https://news.ycombinator.com/item?id=26935838
 - [[2021-04-30]]:- [ ] https://www.packym.com/blog/conjuring-scenius
+- [[2021-04-30]]:- [ ] Heather: Cognitive distortions (≠ biases) https://arfamiliesfirst.com/wp-content/uploads/2013/05/Cognitive-Distortions.pdf
+- [[2021-04-30]]:- [ ] David McDougall: error rates in wikipedia vs Britannica https://www.nature.com/articles/438900a
+- [[2021-04-30]]:  - [ ] http://users.clas.ufl.edu/burt/spaceshotsairheads/borges-funes_el_memorioso.pdf
+- [[2021-04-30]]:  - [ ] https://faculty.washington.edu/timea/art360/funes.pdf
+- [[2021-04-30]]:  - [ ] I really want to shil for one paper as I keep listening to the discussion. https://discovery.ucl.ac.uk/id/eprint/5117/1/5117.pdf
+- [[2021-04-30]]:  - [ ] Habituated: A Merleau-Pontian Analysis of the Smartphone https://www.ideals.illinois.edu/bitstream/handle/2142/101419/66.3.howard.bussell.pdf?sequence=2&isAllowed=y
+- [[2021-04-30]]:  - [ ] Book on country/city split?
+- [[2021-04-30]]:  - [ ] Source James on Peirce/pragmatist collaboration:
+- [[2021-04-30]]:- [ ] Jessica: Chatting with Glue: https://a9.io/glue-comic/
+- [[2021-04-30]]:- [ ] Shay: https://www.directutor.com/content/five-components-communication-model
+- [[2021-04-30]]:- [ ] Ernest: https://ia.net/writer for those who don't know
+- [[2021-04-30]]:  - [ ] also Kittler, *Gramophone, Film, Typewriter* https://www.sup.org/books/title/?id=2192
