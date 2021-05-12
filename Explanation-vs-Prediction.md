@@ -7,8 +7,7 @@
 - Adrian Curie:
   - [In defence of story-telling](https://www.ncbi.nlm.nih.gov/pubmed/28583355): [PDF](http://philsci-archive.pitt.edu/14627/1/Story-telling.pdf)
   - [Scientific Knowledge and the Deep Past](https://www.cambridge.org/core/books/scientific-knowledge-and-the-deep-past/33AC6CBA203EC460F1E294AFAD9CDC36): [PDF](https://core.ac.uk/download/pdf/295732665.pdf)
-
-- Many, many directions to go with this, but one jumping off point is that complexity science has as a basic assumption that science is focused on explanation and discovery rather than prediction and strict hypothesis-testing
+- Many, many directions to go with this, but one jumping off point is that complexity science has as a basic assumption that science is (or should be) focused on explanation and discovery rather than prediction and strict hypothesis-testing
 
 Krakauer:
 
