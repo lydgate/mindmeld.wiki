@@ -4,4 +4,4 @@
 - [ ] Darwin vs Calvin: 
 - [ ] Krakauer 
 
-- Many, many directions to go with this, but one jumping off point is that complexity science has as a basic assumption that science is focused on explanation and discovery rather than prediction and strict hypothesis-testing
+- Many, many directions to go with this, but one jumping off point is that complexity science has as a basic assumption that science is (or should be) focused on explanation and discovery rather than prediction and strict hypothesis-testing
