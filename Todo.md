@@ -14,6 +14,9 @@
 - [[Co-creation-of-the-self]]:- [ ] IG: Trevarthen and Tronick (primary & secondary intersubjectivity; still-face)
 - [[Co-creation-of-the-self]]:- [ ] IG: Katherine Nelson's script theory
 - [[Co-creation-of-the-self]]:- [ ] IG: Stern's psychoanalytic intersubjectivity model
+- [[Explanation-vs-Prediction]]:- [ ] Read Clifford Geertz  "Blurred Genres" (1980): "Science owes more to the steam engine than the steam engine owes to science."
+- [[Explanation-vs-Prediction]]:- [ ] Darwin vs Calvin: [The Human Error Darwin Inspired - Issue 90: Something Green - Nautilus](https://nautil.us/issue/90/something-green/the-human-error-darwin-inspired)
+- [[Explanation-vs-Prediction]]:- [ ] [Krakauer podcast](https://complexity.simplecast.com/episodes/1) (relevant text below)
 - [[Language]]:- [ ] BK: Process word/world thread
 - [[Language]]:- [ ] BK: Process word/world zettel [[12/506a1]]
 - [[Slavich-Questions]]:    - [ ] BK: Drill down on why nature is non-anticipatory and this is important
