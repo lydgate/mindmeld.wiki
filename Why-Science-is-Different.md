@@ -68,7 +68,7 @@ certainly to not be further articulated with innovations and so on.
 - Freedom to leave:THIS NEVER GOT FILLED IN BY IG
 ---
 
-- __I’m not quite sure I understand this part. I completely
+- I’m not quite sure I understand this part BELOW. I completely
 get the idea about “policy”. It’s similar to the idea of a scientific “stance”
 or “attitude”and what we talked about the other day – indeed, the idea is that
 it is not the actual “scientific method” that is the holy grail of science, but
@@ -82,7 +82,7 @@ were saying about the purpose of the book vs its structure (and how these are
 misunderstood) and how that similar to the purpose of a scientific article vs
 its structure (in that they all have the same one: Introduction, Methods,
 Results, and Discussion).__
-- __ __
+
 - __What I do think is right here is the role of ritual in
 both religion and science: Both have structures to their texts that they adhere
 to predictably and that have specific purposes in terms of communicating parts
