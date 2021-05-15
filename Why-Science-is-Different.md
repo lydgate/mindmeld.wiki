@@ -1,6 +1,3 @@
-- **Some open questions**
-    - For me, it would be useful to have in the same place (here) the set of premises about ideologies and how render science and religion, for example, fundamentally alike (e.g., ritual, celebrity, claims to truth)
-    - The dynamic tension, fragmentation,  and articulation seem distinct in science (so they do indeed make science different). But what about the esoteric vocabulary? I imagine that religion tries to make its language accessible to as wide of an audience as possible, to scoop up as many converts as possible. I'm not sure that this was stated explicitly, but does that seem right?
 
 - **No top authority; rather a dynamic tension**: 
     - there's not a pope; there's no single head
@@ -206,3 +203,8 @@ hierarchies through regularly-planned elections
 Vs. hereditary Monarchies: but I think it works
 like that sort of, as opposed to having like a hereditary monarchy where the
 same family might be in place for a long time.
+
+- **Some open questions**
+    - For me, it would be useful to have in the same place (here) the set of premises about ideologies and how render science and religion, for example, fundamentally alike (e.g., ritual, celebrity, claims to truth)
+    - The dynamic tension, fragmentation,  and articulation seem distinct in science (so they do indeed make science different). But what about the esoteric vocabulary? I imagine that religion tries to make its language accessible to as wide of an audience as possible, to scoop up as many converts as possible. I'm not sure that this was stated explicitly, but does that seem right?
+
