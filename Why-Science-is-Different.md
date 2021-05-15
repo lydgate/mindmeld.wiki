@@ -65,9 +65,7 @@ and monarchies (and other types of power structures) are explicitly built to
 remain stable, to maintain homeostasis, to NOT change and “progress” and
 certainly to not be further articulated with innovations and so on.
     - 
-- Freedom to leave:
-
-THIS NEVER GOT FILLED IN BY IG
+- Freedom to leave:THIS NEVER GOT FILLED IN BY IG
 ---
 
 - __I’m not quite sure I understand this part. I completely
