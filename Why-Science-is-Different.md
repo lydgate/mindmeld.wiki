@@ -50,7 +50,7 @@ interesting dissenting opinion and build an influential
 sub-discipline/coalition; there are standards, training and accreditation
 systems so that opinions can be taken seriously
       
-**Science articulates rapidly:**
+-**Science articulates rapidly:**
 - Science does not progress, it articulates; it’s
 this process of articulation that is so rapid within science; it does
 so through its increasing specialization and self-organizing knitting of
@@ -68,29 +68,28 @@ certainly to not be further articulated with innovations and so on.
 - Freedom to leave:THIS NEVER GOT FILLED IN BY IG
 ---
 
-- I’m not quite sure I understand this part BELOW. I completely
-get the idea about “policy”. It’s similar to the idea of a scientific “stance”
-or “attitude”and what we talked about the other day – indeed, the idea is that
-it is not the actual “scientific method” that is the holy grail of science, but
-more this policy towards the pursuit of facts or understanding of nature,
-through exploration and a critical, iteratively doubting position. What I am
-confused about is whether or not (in this section) you were arguing that religions
-also have their own policy by which they approach understanding nature… and
-that although they are different policies, they nevertheless share the fact
-that they rely on one to engage with nature. And so I am not clear what you
-were saying about the purpose of the book vs its structure (and how these are
-misunderstood) and how that similar to the purpose of a scientific article vs
-its structure (in that they all have the same one: Introduction, Methods,
-Results, and Discussion).__
+- _I’m not quite sure I understand this part BELOW. I completely_
+_get the idea about “policy”. It’s similar to the idea of a scientific “stance”_
+_or “attitude”and what we talked about the other day – indeed, the idea is that_
+_it is not the actual “scientific method” that is the holy grail of science, but_
+_more this policy towards the pursuit of facts or understanding of nature,_
+_through exploration and a critical, iteratively doubting position. What I am_
+_confused about is whether or not (in this section) you were arguing that religions_
+_also have their own policy by which they approach understanding nature… and_
+_that although they are different policies, they nevertheless share the fact_
+_that they rely on one to engage with nature. And so I am not clear what you_
+_were saying about the purpose of the book vs its structure (and how these are_
+_misunderstood) and how that similar to the purpose of a scientific article vs_
+_its structure (in that they all have the same one: Introduction, Methods,_
+_Results, and Discussion).___
 
-- __What I do think is right here is the role of ritual in
+-BK TRANSCRIPT: __What I do think is right here is the role of ritual in
 both religion and science: Both have structures to their texts that they adhere
 to predictably and that have specific purposes in terms of communicating parts
 of the “story” of the nature of truth (e.g., the Bible vs the scientific
 article each has its own formulation or presentation of “truth” as it sees it
 and that ritualistic laying of “facts” adds to its predictability and feeling
-of veracity). __
-- think it's the scientific method that matters, it's more
+of veracity). __think it's the scientific method that matters, it's more
 like the scientific policy. So, in the same way that, you know like, okay, the
 beliefs of Mormonism, are different from those of Catholicism, but that's not
 actually that important for how it functions in society, what matters is the
