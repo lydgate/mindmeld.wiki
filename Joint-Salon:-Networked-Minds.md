@@ -2,7 +2,7 @@
 
 - List of active invitees: [[2021 04 23]]
 - Feedback: [[Joint Salon: Networked Minds Feedback]]
-- Notes from salon chat [[2021-04-29 Networked Salon Chat]]
+- Notes from salon chat [[2021 04 30]]
 - Preparation notes for salon (mostly some thoughts on elements of effective intellectual communities, historically): 
     - [[2021 04 24]]
     - [[Social Zettelkasten]]
