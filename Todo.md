@@ -1,5 +1,3 @@
-- [[2021-05-03]]:                - [ ] IG: Note: clarify these examples, given they happen at different time scales and so possibly conflate concepts
-- [[2021-05-03]]:[ ] IG: in [[2021 05 03]] update all points with links, dev psych writing, and summaries of relevant zettels so entry is internally coherent within MM (get rid of red links)
 - [[Agenda]]:- [ ] Read Graeber's [_Utopia of Rules_](https://amzn.to/3o0So0Q)
 - [[Agenda]]:- [ ] Read Sarah Perry, [Ignorance, a skilled practice – Carcinisation](https://carcinisation.com/2020/01/27/ignorance-a-skilled-practice/) (Jake's recommendation)
 - [[Agenda]]:- [ ] Read Shklovsky's _Art as Technique_
@@ -136,3 +134,5 @@
 - [[2021-04-30]]:- [ ] Shay: https://www.directutor.com/content/five-components-communication-model
 - [[2021-04-30]]:- [ ] Ernest: https://ia.net/writer for those who don't know
 - [[2021-04-30]]:  - [ ] also Kittler, *Gramophone, Film, Typewriter* https://www.sup.org/books/title/?id=2192
+- [[2021-05-03]]:                - [ ] IG: Note: clarify these examples, given they happen at different time scales and so possibly conflate concepts
+- [[2021-05-03]]:[ ] IG: in [[2021 05 03]] update all points with links, dev psych writing, and summaries of relevant zettels so entry is internally coherent within MM (get rid of red links)
