@@ -1,3 +1,4 @@
+
 - **Interintellect hosts [Bryan Kam](https://twitter.com/bryankam) and [Isabela Granic](https://twitter.com/PlayNiceInst) continue with the second part of their salon series that aims to understand both the history and potential futures of networked thought.**
 - "And he refused to specialize in anything, preferring to keep an eye on the overall estate rather than any of its parts ... And Nikolay’s management produced the most brilliant results." — Leo Tolstoy, _War and Peace_
 - "Collective IQ is a measure of how effectively a collection of people can concurrently develop, integrate, and apply its knowledge toward its mission.” — Douglas Engelbart
