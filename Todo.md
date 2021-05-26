@@ -1,4 +1,5 @@
 - [[Agenda]]:- [ ] Read Graeber's [_Utopia of Rules_](https://amzn.to/3o0So0Q)
+- [[Agenda]]:- [ ] Henrich Annual Review paper
 - [[Agenda]]:- [ ] Read Sarah Perry, [Ignorance, a skilled practice – Carcinisation](https://carcinisation.com/2020/01/27/ignorance-a-skilled-practice/) (Jake's recommendation)
 - [[Agenda]]:- [ ] Read Shklovsky's _Art as Technique_
 - [[Agenda]]:- [ ] Read Tucker's chapter (note: this might be way too neural-dense; Check for more "user friendly" version): Embodied Meaning:An Evolutionary-Developmental Analysis of Adaptive Semantics https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.878.9532&rep=rep1&type=pdf
