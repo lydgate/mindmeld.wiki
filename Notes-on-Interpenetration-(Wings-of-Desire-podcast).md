@@ -42,12 +42,13 @@
     - **Yes, and...(or +)**
         - I appreciate the clarifying distinction made by specifying interpenetration relations, they are not opposites, they're not only polarities, but they constitute one another in a specific type of relation (i.e., they interpenetrate on another, not just refer to, or stand in contrast to)
         - the discussion about the instantiation of one life, one self living each of the chosen (or not) decisions down the life branches calls to mind Pessoa's ideas of multiple selves:
-            - Each of us is several, is many, is a profusion of selves.
+            - "Each of us is several, is many, is a profusion of selves.
 So that the self who disdains his surroundings is not the same
 as the self who suffers or takes joy in them.
 In the vast colony of our being there are many species of people
-who think and fell in different ways. 
+who think and fell in different ways." 
 - Fernando Pessoa, Livro Do Desassossego
+    - **No, because...(or ?)**
     - **Remaining Questions**
         - Why is the process of individuation beautiful?
         - So meta-cognition is how the brain has evolved to work (biologically and culturally, interactively), and so that pernicious sense of the singular self persists but we continue to wonder: (a) is it an illusion, and what parts are illusory compared to anything at all that the mind "produces", (b) if it's an illusion, is it one worth keeping for it instantiated beauty?, or (c) does the persisting illusion underlie our individual and collective baseline suffering?
