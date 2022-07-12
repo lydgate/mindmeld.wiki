@@ -62,7 +62,7 @@ who think and fell in different ways."
             - Love Constant Beyond Death
     - **Associated Zettel**
         - [[intersubjectivity]]
-        - [[perpectives on the nature of suffering rely on language]]
+        - [[perspectives on the nature of suffering rely on language]]
         - [[ontogeny recapitulates phylogeny]]
-        - [[Innovation and intelligence is a product of collective brains]]
+        - [[Innovation and intelligence are products of collective brains]]
   
