@@ -51,7 +51,7 @@ who think and fell in different ways."
     - **No, because...(or ?)**
     - **Remaining Questions**
         - Why is the process of individuation beautiful?
-        - So meta-cognition is how the brain has evolved to work (biologically and culturally, interactively), and so that pernicious sense of the singular self persists but we continue to wonder: (a) is it an illusion, and what parts are illusory compared to anything at all that the mind "produces", (b) if it's an illusion, is it one worth keeping for it instantiated beauty?, or (c) does the persisting illusion underlie our individual and collective baseline suffering?
+        - So meta-cognition is how the brain has evolved to work (biologically and culturally, interactively), and so that pernicious sense of the singular self persists but we continue to wonder: (a) is it an illusion, and what parts are illusory compared to anything at all that the mind "produces", (b) if it's an illusion, is it one worth keeping for its instantiated beauty?, or (c) does the persisting illusion underlie our individual and collective baseline suffering?
         - The role of awe and its mechanisms: can understanding the experience of awe and transcendence, in the moment, illuminate elements of interpenetration that haven't been explored yet (see zettels below on intersubjectivity, etc)
         - What are the implications of understanding interpenetration processes as fundamentally socially constituted?
     - [[Read later]]
