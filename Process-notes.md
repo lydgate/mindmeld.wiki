@@ -5,7 +5,11 @@ I need a place to track my understanding of collaborative processes that work an
 * B often prefers to rewrite a part we've already worked on than try to find it or cut and paste and work with that seed. He's also more efficient and a better writer that way.
 * Usually, B prefers to have inline edits without tracking at the wording level, especially in later drafts
 * Minimize suggestions for writing that is tracked in google docs at the side. Either leave these comments in the actual document body, or I. should do the writing herself and he can change later if he doesn't like it.
+* Normally doesn't work from an outline
 
 # **Preferences for Isabel**
 * Prefers tracked wording changes in body of document and meta-comments on structure or ideas tracked off to the side with stickies or notes or whatever the format
 * Drafts that are explicitly considered "very rough or first" should be commented on at the level of ideas and organizational structure, not wording
+* When editing, I. prefers to know the word limit up front and from the start
+* If there will be another editor (or many) on one document, the order of who gets the document (or whether it will be edited simultaneously) is ideally communicated. 
+* Always works from an outline (on her own material)
