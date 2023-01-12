@@ -8,7 +8,7 @@ I need a place to track my understanding of collaborative processes that work an
 * Normally doesn't work from an outline
 
 # **Preferences for Isabel**
-* Prefers tracked wording changes in body of document and meta-comments on structure or ideas tracked off to the side with stickies or notes or whatever the format
+* For her own pieces (that is, writing that begins with her or is associated primarily with her own first-authored work), I. prefers tracked wording changes in body of document and meta-comments on structure or ideas tracked off to the side with stickies or notes or whatever the format
 * Drafts that are explicitly considered "very rough or first" should be commented on at the level of ideas and organizational structure, not wording
 * When editing, I. prefers to know the word limit up front and from the start
 * If there will be another editor (or many) on one document, the order of who gets the document (or whether it will be edited simultaneously) is ideally communicated. 
