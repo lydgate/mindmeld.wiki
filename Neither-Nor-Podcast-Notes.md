@@ -6,11 +6,11 @@ Links we discussed:
 
 * Previous podcast episode with Maggie: [The AI and Dark Forest, with Maggie Appleton](https://pod.fo/e/163c8c)
 * My article: "Dependent Origination without any Pali"
-* Part 3 of this series: 
+* Part 3 of this series: https://podfollow.com/1566773049/episode/974a8d0632abb54e13fde4d3623ceb38ea4700d2/view
 * Bryan McGee on whether you can be a good writer and a bad philosopher: https://www.prospectmagazine.co.uk/magazine/bryan-magee-profundity-obscurity-bad-writing
 * Viktor Shklovsky's concept of "Defamiliarization": https://literariness.org/2016/03/17/defamiliarization/
-* Our earlier episode: Experimental and Historical Sciences
-* The Disputers of the Tao (A.C. Graham)
+* Our earlier episode: Experimental and Historical Sciences: https://podcasters.spotify.com/pod/show/bkam/episodes/History-versus-Physics--with-Isabela-Granic-and-Sam-Biagetti-e1unn5l
+* The Disputers of the Tao (A.C. Graham): https://www.jstor.org/stable/2186091
 
 Clerestory by [Bryan Kam](https://bryankam.com/) • Infrequent updates at [Substack](https://bryankam.substack.com/) • All my work plus exclusive content at [Patreon](https://patreon.com/bryankam)
 
