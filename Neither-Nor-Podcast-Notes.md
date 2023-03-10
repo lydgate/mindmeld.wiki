@@ -19,7 +19,7 @@ My website. Occasional updates on my Substack. Frequent updates on my Patreon. S
 
 ***
 Notes if you want to edit:
-* I have a bunch of ums and uhs when I'm particularly struggling to understand or cohere / summarize what I am understanding. Sections that are particularly troublesome:
+* I have a bunch of ums and uhs when I'm particularly struggling to understand or cohere / summarize what I am understanding. Sections that are particularly troublesome which you could delete entirely without missing any real meaning in the episode:
 > * 11:17 - 13:00
 > * 16:44 - 16:58
 > * 47:35 - 48:25
