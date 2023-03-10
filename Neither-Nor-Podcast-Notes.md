@@ -2,16 +2,17 @@
 
 Part 4 in a series of interviews on the book I'm working on, Neither/Nor. In this episode, Isabela Granic and I explore whether AI language models can every be helpful for developing a useful philosophy for our current times. We cover a lot of ground, exploring the myriad ways human thought differs from the processes and outputs of language models. The philosopher, [Arthur Schopenhauer](https://en.wikipedia.org/wiki/Arthur_Schopenhauer), figures centrally throughout our discussion, as we apply his insights about intuition versus rationality. I'm particularly compelled by how Shopenhauer writes about perception, which is immediate and the basis of intuition, versus rationality, which is encapsulated in language, sequential, and unfolds in time. We end with considering the dangers inherent in language, which reifies our concepts and keeps us separate from experience, the only way to check how useful those concepts are in our lived experience. 
 
-# Links we discussed:
-Previous podcast episode with Maggie: [The AI and Dark Forest, with Maggie Appleton](https://pod.fo/e/163c8c)
-My article: "Dependent Origination without any Pali"
-Part 3 of this series: 
-Bryan McGee on whether you can be a good writer and a bad philosopher: https://www.prospectmagazine.co.uk/magazine/bryan-magee-profundity-obscurity-bad-writing
-Viktor Shklovsky's concept of "Defamiliarization": https://literariness.org/2016/03/17/defamiliarization/
-Our earlier episode: Experimental and Historical Sciences
-The Disputers of the Tao (A.C. Graham)
+Links we discussed:
 
-# Clerestory by [Bryan Kam](https://bryankam.com/) • Infrequent updates at [Substack](https://bryankam.substack.com/) • All my work plus exclusive content at [Patreon](https://patreon.com/bryankam)
+* Previous podcast episode with Maggie: [The AI and Dark Forest, with Maggie Appleton](https://pod.fo/e/163c8c)
+* My article: "Dependent Origination without any Pali"
+* Part 3 of this series: 
+* Bryan McGee on whether you can be a good writer and a bad philosopher: https://www.prospectmagazine.co.uk/magazine/bryan-magee-profundity-obscurity-bad-writing
+* Viktor Shklovsky's concept of "Defamiliarization": https://literariness.org/2016/03/17/defamiliarization/
+* Our earlier episode: Experimental and Historical Sciences
+* The Disputers of the Tao (A.C. Graham)
 
-# My website. Occasional updates on my Substack. Frequent updates on my Patreon. See also the InterIntellect for events.
+Clerestory by [Bryan Kam](https://bryankam.com/) • Infrequent updates at [Substack](https://bryankam.substack.com/) • All my work plus exclusive content at [Patreon](https://patreon.com/bryankam)
+
+My website. Occasional updates on my Substack. Frequent updates on my Patreon. See also the InterIntellect for events.
 **Links**
