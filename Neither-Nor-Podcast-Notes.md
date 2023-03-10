@@ -15,4 +15,12 @@ Links we discussed:
 Clerestory by [Bryan Kam](https://bryankam.com/) • Infrequent updates at [Substack](https://bryankam.substack.com/) • All my work plus exclusive content at [Patreon](https://patreon.com/bryankam)
 
 My website. Occasional updates on my Substack. Frequent updates on my Patreon. See also the InterIntellect for events.
-**Links**
+
+
+***
+Notes if you want to edit:
+* I have a bunch of ums and uhs when I'm particularly struggling to understand or cohere / summarize what I am understanding. Sections that are particularly troublesome:
+> * 11:17 - 13:00
+> * 16:44 - 16:58
+> * 47:35 - 48:25
+> * there's loud noise in the background, I think it's traffic on my side; particularly loud around 50:28 for about 5 min
