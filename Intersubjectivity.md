@@ -3,7 +3,20 @@ Reading list for further thinking about intersubjectivity and its basis for thou
 * https://www.nature.com/articles/s41598-023-29776-6.epdf?sharing_token=cW6fl37s2FmFk6IOJ8IestRgN0jAjWel9jnR3ZoTv0N2EmOBrL9G6Sv_UOU-P9_SEePgzRQTMr3L6BRkXTuCJeHWBhZz6Uf3_3mw5-p3xeKLhCUayHdl-dewR6DnBISRhtqjC5nmeZkoSWVys4CD0geRRvB_QyThQu_B3ipKn14%3D
 * Jung's work on synchronicity: https://en.wikipedia.org/wiki/Synchronicity
 
-Placeholder for intersubjectivity.
+Notes on The Remarkable Ways our Brains Slip into Synchrony (link above):
+- URL:: https://thereader.mitpress.mit.edu/the-remarkable-ways-our-brains-slip-into-synchrony/
+- ### Highlights first synced by #Readwise [[April 3rd, 2022]]
+    - The Remarkable Ways Our Brains Slip Into SynchronyMany of our most influential experiences are shared with and, according to a growing body of cognitive science research, partly shaped by other people.MIT Press ReaderMichael J. Spivey
+        - **Note**: All part of the science of belonging
+    - The information that makes you who you are includes not just the information carried inside your brain, body, and nearby objects but also the information carried by the people around you.
+        - **Note**: Premise: the self is constituted by more than only your brain, body, and even nearby objects, but also by the people most close to you (emotionally and cognitively, but presumably also spatially)
+    - old Spanish proverb that goes, “Dime con quien andas y te diré quien eres”: Tell me with whom you walk, and I’ll tell you who you are. [[intersubjectivity]]
+    - And just like Kelso’s two index fingers, as these two people speed up their antiphase leg movements, they tend to slip into an in-phase pattern.
+        - **Note**: cool: Kelso's finger wagging phase/anti-phase experiment works with two separate people trying to anti-synch their leg movements.
+    - Your own action-perception cycle can share information back and forth with someone else’s action-perception cycle, in a manner that makes the two of you synchronize and behave a little bit like one system.
+        - **Note**: while observing another and trying to resist coordination, it becomes almost impossible to avoid acting as one system when the task gets fast/hard enough... we have a natural inclination to act as one when "stressed"
+
+So when we are stressed, and we are together with a trusted other, we are more likely to become quickly synchronized and behave as one system. When we are "at rest" or safe, then we can act as an individual, and self-explore, meditate, write, create, etc on our own, decoupled from others. But there needs to be a continual "touching social base(line)", I think, to maintain that sense of safety so that one can explore on one's own. As the securely-attached infant with their mother, they can be "alone in the presence of the other" and exploration and play is joyful and productive. But we start, and go back to, our baseline social dynamic to fuel up on the social-emotional juice we need to keep going. It is not that we are alone, and should be so, and we seek out social connection once in a while for the fun of it. 
 
 - [[Isabela Salon 3]]
 - https://alexdanco.com/2019/04/28/secrets-about-people-a-short-and-dangerous-introduction-to-rene-girard/
