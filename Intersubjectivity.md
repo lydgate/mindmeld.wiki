@@ -1,3 +1,8 @@
+Reading list for further thinking about intersubjectivity and its basis for thought, creativity, regulation, and so on:
+* https://thereader.mitpress.mit.edu/the-remarkable-ways-our-brains-slip-into-synchrony/
+* https://www.nature.com/articles/s41598-023-29776-6.epdf?sharing_token=cW6fl37s2FmFk6IOJ8IestRgN0jAjWel9jnR3ZoTv0N2EmOBrL9G6Sv_UOU-P9_SEePgzRQTMr3L6BRkXTuCJeHWBhZz6Uf3_3mw5-p3xeKLhCUayHdl-dewR6DnBISRhtqjC5nmeZkoSWVys4CD0geRRvB_QyThQu_B3ipKn14%3D
+* 
+
 Placeholder for intersubjectivity.
 
 - [[Isabela Salon 3]]
