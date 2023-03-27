@@ -40,5 +40,5 @@ git add Stats.md
 
 count
 
-git commit -q -m "Update Zettel count/Generate todo list"
-git push -q
+#git commit -q -m "Update Zettel count/Generate todo list"
+#git push -q
