@@ -32,18 +32,18 @@
 now. I make no strong claim about whether they were a bad idea for their
  time and place really. I'm sure they couldn't help themselves."
                 - We are being careful to try to avoid going in the wrong direction for our specific NOW TIMES. N/N is not a dogmatic framework that is deconctextualized and ahistorical.
-        - 2. __Ways of knowing can be meaningfully divided into two modes: intuition and reason. __We don't want to reify this dichotomy as much as name it and encourage the continuous oscillations between these modes of knowing ("Peirce says Kant draws a usefully sharp distinction between intuition and discursive thought... )
+        - 2. _Ways of knowing can be meaningfully divided into two modes: intuition and reason._ We don't want to reify this dichotomy as much as name it and encourage the continuous oscillations between these modes of knowing ("Peirce says Kant draws a usefully sharp distinction between intuition and discursive thought... )
             - Do we want to list out thinkers who make this same distinction and where they stand? Is this a useful exercise? What do we learn from laying out these thinkers and their approaches, over historical time, and distinguishing why, when, and how they emerged?
-        - 3. __The methods of N/N that work best are iterative and involve trial-and-error, improvisation, tinkering, experimentation, Darwinian variation and selection__
+        - 3. _The methods of N/N that work best are iterative and involve trial-and-error, improvisation, tinkering, experimentation, Darwinian variation and selection._
             - e.g., can be applied to Physics, but also baseball, as discussed in the writing
-        - 4. __All meaning and causal relations are socially derived.__ From the most basic self-focused processes to societal, historical, and scientific processes phenomena need to be understood first and foremost as emergent from social relations, not individual-based factors
+        - 4. _All meaning and causal relations are socially derived._ From the most basic self-focused processes to societal, historical, and scientific processes phenomena need to be understood first and foremost as emergent from social relations, not individual-based factors
             - we discussed how shared concepts feel good for a reason
             - developmentally, concepts are born from early shared perceptions that are co-recognized by our close social partners (starting with the mother)
-        - 5. __The correct foci of examination are processes/relational not entities/objects__.
+        - 5. _The correct foci of examination are processes/relational not entities/objects._
             - "we're not making claims about static entities that are "true" or anything at all about 'truth"'
             - Most realists/universalists: all the definitions and ways of talking about truth are not claims about HOW to look at phenomena, they're about what those phenomena really are: "Truth really exists" (p. 25: key writing on the social derivation of "truth")
             - Whitehead relevant, but just the beginning; related to writing on the cup throughout first part of writing piece, moving deep into how concepts are culturally derived through shared social processes that shape perception and attention 
-        - 6.  __N/N is about committing to the non-collapse, the movement, the oscillations, the non-dogmatic, skeptical move__.
+        - 6.  _N/N is about committing to the non-collapse, the movement, the oscillations, the non-dogmatic, skeptical move._
             - it is essentially Taoist but unlike Taoism as its usually presented, N/N is about pragmatic usefulness (practices that can be applied daily to self and society)
                 - we suggest ways to go beyond the Dharma talks, into daily pragmatic practices that shift mind/heartsets (sorry... cheesy, but you get what I mean)
                 - how do you apply these practices on the days/weeks/months level (which goes beyond the moment-to-moment meditation practices)?
@@ -59,7 +59,7 @@ proliferating, taking things down the logical paths. Though perhaps his
 interlocutors are ancient enough not to feel good about this naturally. 
 Maybe to them it feels bad."
                         - Fun article: Socrates as hedonist: he's doing the pleasurable thing; he's taking the easy way out
-        - 7. __Because N/N in its written manifestation (book/articles) lays out a theoretical approach, it correctly begins in practice/intuition.__ 
+        - 7. _Because N/N in its written manifestation (book/articles) lays out a theoretical approach, it correctly begins in practice/intuition. _
             - In order to lay out a theoretical/conceptual set of claims, N/N starts with experience (e.g., diabetes, recovery). After the conceptual claims are presented, it then moves back to practice to check if it works, what works better than other elements, etc. and iterates.
                 - "Unlike Chapman who starts in intellectual realms and ends in them, we follow 
 Schopenhauer's advise not to. Our advice goes beyond the theoretical to the practical, with methodology and practice steps."
