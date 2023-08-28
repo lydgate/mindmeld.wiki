@@ -25,7 +25,7 @@
         - **3. Methodology and also a philosophy in itself, useful for evaluating claims across disciplines and cultural concerns**
             - Once we have a useful methodology to evaluate philosophical approaches, and their diverse claims, we us N/N as a philosophical framework itself and apply its practices and insights to physics, history, sociology, anthropology, mathematics, psychology (?)
     - **(B)  Core principles of N/N** (interrelated, but distinct, and nonlinear in that they form a web of principles, not a list of steps that need to be followed sequentially)
-        - 1. ___All concepts/epistemologies, philosophies, etc. require a historical lens to understand their meaning/purpose and usefulness ___
+        - 1. _All concepts/epistemologies, philosophies, etc. require a historical lens to understand their meaning/purpose and usefulness._
             - Nietzsche: can't examine final form, must examine history of any idea (e.g., on morality, looking at a final system of morality is unscientific because it justifies that one morality, not sets or systems; without history and context, we get it wrong)
             - Remember and repeatedly return to N/N being a project that is born from our time and place in history.
                 - "Kant and  Peirce have bad ideas that are not going to help us from where we are 
