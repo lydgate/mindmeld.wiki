@@ -1,7 +1,7 @@
 - Notes on [[Dry Run]] of [[neither/nor]] writing by [[Bryan]]
     - **(A) The N/N approach: A methodology for self, philosophy, and society/science**
         - **1.  Personal and pragmatic methodology to alleviate suffering:** 
-            - " The point of Neither/Nor is to evaluate the **effects** of adopting different metaphysical assumptions... [on personal suffering]" 
+            - " The point of Neither/Nor is to evaluate the **effects** of adopting different metaphysical assumptions... [on personal suffering]" (see bottom of page for further articulations and questions for elaboration)
             - Dependent origination discussion: "Buddha teaches patiloma and anuloma paticcasamuppada. These are methods by which we can build concepts and stories and then destroy them. Doing this repeatedly brings insight into the nature of what we're concerned with"
                 - The original sin of the "cowardly" set of philosophers: to build epistemologies that start in fear (e.g., Daston) and anger (e.g., Pierce); they are reactionary and start with personal suffering
                     - "The true end goal is to reside comfortably on neither end of the [universal/nomonalism] spectrum. But you're better off reading Derrida than reading Pinker, or other people who will lull you into a false sense of comfort. It's fine to do that in your 20s, out of fear, but __****growing up means getting over that desire to know.****__"
