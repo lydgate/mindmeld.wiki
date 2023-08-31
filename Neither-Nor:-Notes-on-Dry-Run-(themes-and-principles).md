@@ -68,3 +68,4 @@ Schopenhauer's advise not to. Our advice goes beyond the theoretical to the prac
                 - It needs to have a static form as simply a directional post. It is on the correct path, we follow it both in practice and through abstract thought, and look around carefully every few posts.
                 - We examine whether the theory put into practice is useful.  Towards this same aim, I am co-developing small-group collective practices that build creative individuals’ trust and confidence while providing a safe social container for fast feedback and productive accountability.
     - ---
+
