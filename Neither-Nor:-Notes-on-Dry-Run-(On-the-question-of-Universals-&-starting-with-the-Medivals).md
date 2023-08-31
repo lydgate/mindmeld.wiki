@@ -19,6 +19,24 @@ Latin (500 AD). Then it kind of kicks off a few more times. Kant in the
     - Concepts themselves, labelling and recognizing them, is pleasurable
         - Kant work on the subject
         - related to the L. Smith Evolution paper: https://cogdev.sitehost.iu.edu/labwork/oudeyerSmithTopics16.pdf
+
+- **Our perceptions carve nature at functional joints __that are not universal__**
+    - **Perception underlies the formation of concepts**
+        - "If animals have concepts already, then we probably cannot get around seeing in concepts. It's not right to regard concepts as "made-up" or "just words." They may be fundamental to perception, and we are not doubting perception. At least, we are not doubting that perception is occurring and seems to be the only way we can know anything at all."
+            - No, we can't doubt perception. That is the source from which we try to reduce surprise, try to build a more predictable, tamable environment. We've gone too far, but that doesn't mean that our biological perceptual system wasn't correctly built in the wild to explore, then exploit through the concepts we've acquired from repeatedly sampling the environment.
+            - "I think that what is luxury for the Buddha becomes basic by the time of Nagarjuna. In other words: the Buddha gets advanced dukkha first. He suffers more than most, because he has more pleasures than most, more luxuries, more education. He experiences papanca because he is rich. But many others can relate because he roots suffering in craving, aversion, etc. 700 years later, Nagarjuna takes papanca as basic. I want to say that this shows a shift like literacy rates going up. 
+                - Important: it is the rich, noble, people who have leisure time that brings them the time/space to develop and exercise abstract reasoning skills. 
+                    - It's like the poor and oppressed remain tweens/ pre-adolescents... they never get to pre-abstract reasoning.
+                    - these abstract reasoning abilities make all abstractions obvious now 
+                    - I'm thinking...Then as more and more people get the "abstractions virus", more and more people shift into a type of cultural stage of adolescence, exercise their abstract reasoning capabilities, and then we go too far, eventually. We're now a bunch of societies of kids in their 20s, having failed to continue to develop onwards to Kegan's Stages 4/5
+    - But "not everyone categorizes in the way that we do"
+        - THIS is the core point:
+1. We categorize. This IS the nature of human, socially evoloved minds
+2. WHAT we categorize, and HOW, varies across cultures and animals.
+3. Ergo, no category / concept is "out there" in nature, we make them up with our social conspecifics.
+4. And we mistake these concepts as something we have discovered out the world, rather than dreamed them up together; we misunderstand the creative process, the way we create these concepts; __this is a cultural process of variation and selection, much of it through play __
+        - 5. These forward causal stories cause us to suffer individually, and also to increasingly polarize, reify power-focused systems, and kill each other to defend these concepts / universals
+
 - **"Why are we interested in the Medievals specifically, on universals?:**
     - 1. It's unfamiliar. Most people don't have an understanding of this, so we can show how forward- order dependent arising gets built up.
     - 2. On the other hand, we take categories for granted as existing, naively in speech. We're naive realists, because we assume the noumenon functions like the phenomenon. We assume reality "is" like language.
