@@ -69,3 +69,17 @@ Schopenhauer's advise not to. Our advice goes beyond the theoretical to the prac
                 - We examine whether the theory put into practice is useful.  Towards this same aim, I am co-developing small-group collective practices that build creative individuals’ trust and confidence while providing a safe social container for fast feedback and productive accountability.
     - ---
 
+**Further considerations related to the motivations of philosophers (linked to first theme above regarding the motivation to alleviate suffering:**
+
+- **"All epistemology begins in fear and no epistemology survives curiosity."** (this is beautiful)
+- Is there a core fear/anger that is the primary driver of N/N?
+    - law of excluded middle (why must there be this and not that)
+    - law of contradictions (why the hell CAN'T we have paradoxes? We argue we need their lens)
+    - the unexamined mainstream view
+- Related, are all epistemologies and/or systems to think with motivated by cowardice (I think not)? What is the essential difference between those that are and are not?
+    - the cowardly approach doesn't mean these systems are "wrong", they're just a response to flux, uncertainty; the end result is to end the search
+    - the alternative is driven by curiosity; ceaseless investigation
+    - we see this at the societal/science world with the replication crisis
+- Are we proposing something similar to "know thyself" and "know how to aleviate your own suffering" are the foundations from which we will respect philosophers? 
+    - I wonder if this set of questions wouldn't make a fun Aeon article, with a review of the men / women as well as the processes used for this self investigation 
+
