@@ -19,3 +19,15 @@ ffmpeg -i $FILE1 -i $FILE2 -filter_complex "[0:a]amerge=inputs=2,pan=stereo|FL<$
 
 - [ ] Use Chrome on both sides and better interfaces
 - [ ] Try Zoom H4n as an audio interface
+
+Another idea from [here](https://www.youtube.com/watch?v=Rj7sbBng-T8).
+Basic idea is to duplicate the mono track into two channels, offset one by a slight time difference, then run different filters.
+(He does a high-pass on one channel and a low-pass on the other, then different reverbs on each channel.)
+Now one option is to do this manually, another would be to run an automatic "pseudo-stereo" plugin.
+
+But in the case of Squadcast, what we have is two mono tracks, each containing one person's voice.
+The above ffmpeg command just pans them so that they're still simultaneous, but they are each panned a bit to one side.
+From [here](https://www.ncbi.nlm.nih.gov/books/NBK10820/), I could try offsets from 10 microseconds to 700 microseconds.
+In other words, duplicate each track, then attenuate one of each and offset it by a similar duration, then mix it all down.
+
+I got good effects with adding the minimum: 1 or 2 milliseconds delay, and then adding a tiny bit of reverb to the quieter track.
