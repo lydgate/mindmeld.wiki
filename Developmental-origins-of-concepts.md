@@ -1,3 +1,6 @@
+SOME SUMMARY OF THESE DATA:
+Research on infant cognitive development shows that perceptual and sensorimotor abilities emerge months before symbolic or conceptual reasoning. Infants demonstrate sophisticated perceptual discrimination and object permanence by 4-6 months (Baillargeon 1987), while the capacity for symbolic representation and abstract categorization emerges substantially later, around 18-24 months with the development of language and pretend play (Deloache 2004). Similarly, Piaget's stages of cognitive development demonstrate that children operate through sensorimotor engagement with the environment for approximately the first two years of life before developing the capacity for symbolic thought in the preoperational stage (Piaget 1952).
+
 # The Developmental Origins of Concepts...
 Exported on 29/01/2025 at 17:54:56 [from Claude Chat](https://claude.ai/chat/91f72186-4ec1-4ced-84eb-d059372b33e4) - with [SaveMyChatbot](https://save.hugocollin.com)
 
